@@ -1,0 +1,241 @@
+<?xml-stylesheet type="text/xsl" href="edition.xsl"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>
+          <title xml:lang="ta">Tolkāppiyam Collatikāram</title> 94.
+        </title>
+      </titleStmt>
+      <publicationStmt>
+        <p/>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:lang="en">
+          <msIdentifier>
+          </msIdentifier>
+          <msContents>
+            <summary>
+              <p/>
+            </summary>
+          </msContents>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc>
+      <change/>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="ta" type="edition">
+    <body>
+        <lg xml:id="TolC094">
+          <l>atuveṉ vēṟṟumai yuyartiṇait tokaivayi</l>
+          <l>ṉatuve ṉurupukeṭak kukaram varumē.</l>
+        </lg>
+    </body>
+  </text>
+  <text xml:lang="ta" type="edition">
+    <body>
+        <head>Iḷampūraṇar</head>
+        <p xml:lang="en">ed. <persName xml:lang="ta">Namaccivāya Mutaliyār</persName> 1941, <ref target="https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMelJhy.TVA_BOK_0007521/page/73/mode/1up">73</ref>.</p>
+      <p>
+ic cūttiram eṉṉutaliṟṟō veṉiṉ, āṟāvatu nāṉkāvataṉōṭu mayaṅkumāṟu uṇarttutal nutaliṟṟu.
+      </p>
+      <p>
+urai:
+mēl, ‘iyaṟkaiyi ṉuṭaimaiyiṉ muṟaimaiyiṉ’ [vēṟṟumai - 14] eṉa, āṟāvataṉai muṟaimaip poruṭku uritteṉṟu ōtiṉāṉ; am muṟaimaip poruḷ uyartiṇaikkāyiṉ atu eṉ urupu keṭak kukaram varum eṉṟavāṟu.
+      </p>
+      <p>
+varalāṟu:
+      </p>
+      <lg xml:id="TolC094-Ilam-cit1">
+        <l>nampikku makaṉ</l>
+      </lg>
+      <p>
+eṉa varum.
+      </p>
+      <lg xml:id="TolC094-Ilam-cit2">
+        <l>nampiyatu makaṉ</l>
+      </lg>
+      <p>
+ eṉpuḻi iḻukkuḷḷatu kaṇṭu, atu kāttavāṟu. (11)
+      </p>
+    </body>
+  </text>
+  <text xml:lang="ta" type="edition">
+    <body>
+        <head>Cēṉāvaraiyar</head>
+        <p xml:lang="en">ed. <persName xml:lang="ta">Ci. Vai. Tamōtarampiḷḷai</persName> 1868, <ref target="https://archive.org/details/tolkppiyamcollat00unse/page/n98/mode/1up">95</ref>.</p>
+      <p>i-ḷ. 
+āṟāmvēṟṟumaipporuṇmēl varum uyartiṇaittokaikkaṇ urupu virippuḻi atuveṉṉumurupu keṭa ataṉ poruṭkaṇ nāṉkāmurupu varum.
+        e-ṟu.</p>
+      <p>
+īṇṭu atuveṉurupu keṭutalāvatu avvurupu āṇṭu vārāmai.
+      </p>
+      <lg xml:id="TolC094-Cena-cit1">
+        <l>nampi makaṉ,</l>
+      </lg>
+      <lg xml:id="TolC094-Cena-cit2">
+        <l>naṅkai kaṇavaṉ</l>
+      </lg>
+      <p>
+eṉṉuntokaikaḷai virippuḻi,
+      </p>
+      <lg xml:id="TolC094-Cena-cit3">
+        <l>nampikku makaṉ,</l>
+      </lg>
+      <lg xml:id="TolC094-Cena-cit4">
+        <l>naṅkaikkuk kaṇavaṉ</l>
+      </lg>
+      <p>
+eṉa nāṉkaṉurupu vantavāṟu kaṇṭukoḷka.
+      </p>
+      <p>
+uyartiṇait tokaivayi ṉatuveṉurupu keṭak kukaram varumeṉṟataṉāṉ, āṟaṉurupu aḵṟiṇaippāṟōṉṟa niṟṟal peṟṟām.
+      </p>
+      <p>
+uyartiṇaittokaivayiṉ āṟāvataṉai vilakki nāṉkāvatē cēṟaliṉ, “itaṉatituviṟṟu” eṉṉuñcūttirattāṟkūṟappaṭum poruḷōṭu uṭaṉ vaiyātu itaṉai vēṟu kūṟiṉār.	(11)
+      </p>
+      </body>
+  </text>
+  <text xml:lang="ta" type="edition">
+    <body>
+      <head>Nacciṉārkkiṉiyar</head>
+      <p xml:lang="en">ed. <persName xml:lang="ta">Irāma. Kōvintacāmipiḷḷai</persName> 1997, <ref target="https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZM3kZpy.TVA_BOK_0008472/page/n144/mode/1up">116</ref>–<ref target="https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZM3kZpy.TVA_BOK_0008472/page/n145/mode/1up">117</ref>.</p>
+      <p>
+āṟāvataṉ poruḷilvarum uyartiṇait tokaiyil nāṉkaṉ urupu virital.
+      </p>
+      <lg>
+        <l>atuveṉ vēṟṟumai yuyartiṇait tokaivayi</l>
+        <l>ṉatuve ṉurupukeṭak kukaram varumē.</l>
+      </lg>
+      <p>
+iḵtu, āṟāvataṟ kōtiya muṟaip poruṭka ṇāṉkāvatu viriyumāṟum, āṟa ṉurupukeṭa vataṉuṭaimaip poruḷ viriyumāṟuṅ kūṟukiṉṟatu.
+      </p>
+      <p>
+(i-ḷ)
+uyartiṇait tokaivayiṉ kukaram varum ― uyartiṇaip poru ḷiraṇṭu cērntaviṭat turupu virippuḻi nāṉkaṉurupu viriyum, atuveṉ vēṟṟumai yatuveṉurupu keṭavarum ― aḵtaṉṟi yav vuyartiṇait tokaivayiṉāṟām vēṟṟumaiyai virippuḻi yavvatu veṉurupu tāṉ keṭṭup pōka vataṉuṭaimaip poruḷ viriyuneṉṟa vāṟu.
+      </p>
+      <p>
+(u-m)
+      </p>
+      <lg xml:id="TolC094-Nacc-cit1">
+        <l>‘nampimakaṉ
+        </l>
+      </lg>
+      <p>
+eṉṉum tokai
+      </p>
+      <lg xml:id="TolC094-Nacc-cit2">
+        <l>nampikku makaṉ
+        </l>
+      </lg>
+      <p>
+eṉa viriyum
+      </p>
+      <p>
+iḵtu urupu mayakkam.
+      </p>
+      <p>
+iṉi,
+      </p>
+      <lg xml:id="TolC094-Nacc-cit3">
+        <l>‘niṉmakaḷ pālu muṇṇāḷ paḻaṅkaṇkoṇṭu’</l>
+      </lg>
+      <lg xml:id="TolC094-Nacc-cit4">
+        <l>‘yāmem makaṉaippā rāṭṭa’</l>
+        <trailer>(kali)</trailer>
+      </lg>
+      <lg xml:id="TolC094-Nacc-cit5">
+        <l>‘eṉṉaṇiyiyaṟ kuṟumaka ḷāṭiya’</l>
+        <trailer>(naṟṟiṇai.)</trailer>
+      </lg>
+      <p>
+        eṉpavaṟṟuḷatu veṉuṟupu keṭa, ataṉuṭaimaip poruḷ virintavāṟu kāṇka. ivai yurupunilaikkaḷattup poruḷ mayaṅkiṉa. ivaṟṟiṟku, nāṉkaṉurupu virippiṉ
+      </p>
+      <lg xml:id="TolC094-Nacc-cit6">
+        <l>niṉakku makaḷā kiyavaḷ</l>
+      </lg>
+      <lg xml:id="TolC094-Nacc-cit7">
+        <l>eṉakku makaṉākiyavaṉai</l>
+      </lg>
+      <lg xml:id="TolC094-Nacc-cit8">
+        <l>eṉakku makaḷākiya kuṟumakaḷ</l>
+      </lg>
+      <p>
+eṉa vākkaṅ koṭuttuk kūṟalvēṇṭum; āṇṭam muṟaimai ceyaṟkaiyām; ākaliṉatu poruḷaṉmai yuṇarka.
+<num xml:lang="en">(11)</num>
+      </p>
+    </body>
+  </text>
+  <text xml:lang="ta" type="edition">
+    <body>
+      <head>Teyvaccilaiyār</head>
+      <p xml:lang="en">1949, <ref target="https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZU1k0My.TVA_BOK_0007188/page/n84/mode/1up">77</ref>.</p>
+      <p>
+āṟāvatu nāṉkāvataṉōṭu mayaṅkumāṟu uṇarttutal nutaliṟṟu.
+      </p>
+      <p>
+i-ḷ:―
+uyartiṇait tokaipporuṇmēl varum atuveṉvēṟṟumai atu eṉṉum urupukeṭak kukaram varum.
+e-ṟu.
+      </p>
+      <p>
+u-m.―
+      </p>
+      <lg xml:id="TolC094-Tey-cit1">
+        <l>nampi makaṉ</l>
+      </lg>
+      <p>
+eṉpataṉaik kiḻamaip poruḷpaṭa virippuḻi,
+      </p>
+      <lg xml:id="TolC094-Tey-cit2">
+       <l>nampikku makaṉ</l>
+      </lg>
+      <p>
+eṉa viriyum.
+      </p>
+      <lg xml:id="TolC094-Tey-cit3">
+        <l>nampiyatu makaṉ</l>
+      </lg>
+      <p>
+eṉiṉ vaḻuvām.	[15]
+      </p>
+    </body>
+  </text>
+  <text xml:lang="ta" type="edition">
+    <body>
+      <head>Kallāṭaṉār</head>
+      <p xml:lang="en">ed. <persName xml:lang="ta">Cuntaramūrtti</persName> 1964, <ref target="https://archive.org/details/TVG27Tolkappiyam/page/87/mode/1up">87</ref>.</p>
+      <p>
+eṉ - eṉiṉ, āṟāvatu nāṉkāvataṉōṭum mayaṅkumāṟu uṇarttutal nutaliṟṟu.
+      </p>
+      <p>
+(i-ḷ.)
+atu eṉṉum vāypāṭṭaiyuṭaiya āṟām vēṟṟumai, uyartiṇait tokaivayiṉ atu eṉṉum vāypāṭu keṭa nāṉkāvatāy varum, 
+(e - ṟu.)
+      </p>
+      <p>
+        (e-ṭu.)
+      </p>
+      <lg xml:id="TolC094-Kal-cit1">
+        <l>nampi makaṉ,</l>
+      </lg>
+      <lg xml:id="TolC094-Kal-cit2">
+        <l>nampikku makaṉ</l>
+      </lg>
+      <p>
+eṉpatu ilakkaṇa milvaḻi mayaṅkal.
+      </p>
+      <lg xml:id="TolC094-Kal-cit3">
+        <l>nampiyatu makaṉ</l>
+      </lg>
+      <p>
+eṉpatu iṉmaiyiṉeṉka.
+      </p>
+      <p>
+iccūttirattāṉē iv vurupōṭottut tam poruḷpaṭa nillātu peyarpōl āṟāvatu pāl tōṉṟi niṟkum eṉpatu peṟṟām. in nayattāṉē viṉaikkuṟippu urimaippaṭā niṟkum vaḻiyuṇṭēṉum koḷka.	(11)
+      </p>
+    </body>
+  </text>
+</TEI>
