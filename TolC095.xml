@@ -31,30 +31,48 @@
     <body>
         <lg xml:id="TolC095">
           <l>taṭumāṟu toḻiṟpeyark kiraṇṭu mūṉṟuṅ</l>
-          <l>kaṭinilai yilavē poruḷvayi ṉaṉa.</l>
+          <l>kaṭinilai yilavē poruḷvayi ṉāṉa.</l>
         </lg>
     </body>
   </text>
   <text xml:lang="ta" type="edition">
     <body>
         <head>Iḷampūraṇar</head>
-        <p xml:lang="en">ed. <persName xml:lang="ta">Namaccivāya Mutaliyār</persName> 1941, <ref target="https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMelJhy.TVA_BOK_0007521/page/73/mode/1up">73</ref>.</p>
+        <p xml:lang="en">ed. <persName xml:lang="ta">Namaccivāya Mutaliyār</persName> 1941, <ref target="https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMelJhy.TVA_BOK_0007521/page/73/mode/1up">73</ref>–<ref target="https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMelJhy.TVA_BOK_0007521/page/74/mode/1up">74</ref>.</p>
       <p>
+ic cūttiram eṉṉutaliṟṟō veṉiṉ, iraṇṭāvatum mūṉṟāvatum mayaṅkumāṟu uṇarttutal nutaliṟṟu.
       </p>
       <p>
 urai:
+taṭumāṟu toḻiṟpeyarkku iraṇṭām vēṟṟumaipporuḷum mūṉṟāmvēṟṟumaipporuḷum okkum eṉṟavāṟu.
       </p>
       <p>
 varalāṟu:
       </p>
       <lg xml:id="TolC095-Ilam-cit1">
-        <l></l>
+        <l>pulikol yāṉai</l>
       </lg>
       <p>
-eṉa varum.
+        eṉpatu. atu virippuḻip,
+      </p>
+      <lg xml:id="TolC095-Ilam-cit2">
+       <l>puliyaik koṉṟa yāṉai ―</l>
+      </lg>
+      <lg xml:id="TolC095-Ilam-cit3">
+        <l>puli kol yāṉai;</l>
+      </lg>
+      <lg xml:id="TolC095-Ilam-cit4">
+        <l>puliyāṟ kollappaṭṭa yāṉai ―</l>
+      </lg>
+      <lg xml:id="TolC095-Ilam-cit5">
+        <l>puli kol yāṉai;</l>
+      </lg>
+      <p>
+        eṉa iraṇṭiṟkum okkum.
       </p>
       <p>
- (11)
+taṭumāṟutal eṉpatu iraṇṭiṟku urittāyc ceṉṟu varutal. īṇṭuk kōṟaṟṟoḻil iraṇṭiṟkum okkum.
+ (12)
       </p>
     </body>
   </text>
@@ -99,8 +117,8 @@ koṉṟa, kolleṉpaṉa viṉaimutaṟporuṭkuriyavākap puliyeṉpatu ceyapp
       <p>
       </p>
       <lg>
-        <l></l>
-        <l></l>
+        <l/>
+        <l/>
       </lg>
       <p>
       </p>
@@ -111,7 +129,7 @@ koṉṟa, kolleṉpaṉa viṉaimutaṟporuṭkuriyavākap puliyeṉpatu ceyapp
 (u-m)
       </p>
       <lg xml:id="TolC095-Nacc-cit1">
-        <l></l>
+        <l/>
       </lg>
       <p>
 <num xml:lang="en">(12)</num>
@@ -132,7 +150,7 @@ e-ṟu.
 u-m.―
       </p>
       <lg xml:id="TolC095-Tey-cit1">
-        <l></l>
+        <l/>
       </lg>
       <p>
 [16]
@@ -153,11 +171,105 @@ u-m.―
         (e-ṭu.)
       </p>
       <lg xml:id="TolC095-Kal-cit1">
-        <l></l>
+        <l/>
       </lg>
       <p>
         (12)
       </p>
     </body>
   </text>
-</TEI>
+<standOff corresp="#TolC095" type="wordsplit">
+<interp type="alignment" select="0">20MG5M2G2ML3M2G15MG16M,67MG</interp>
+<entry>
+<form>taṭumāṟu</form>
+<def>be deranged</def>
+<gramGrp>
+  <gram type="role">verbal root</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>toḻil</form>
+<def>action</def>
+<form type="sandhi">toḻiṟ</form>
+<gramGrp>
+  <gram type="role">noun</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>peyarkk<c type="elided">u</c></form>
+<def>word</def>
+<form type="sandhi">peyarkk</form>
+<gramGrp>
+  <gram type="role">dative</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>iraṇṭ<c type="elided">u</c>-um</form>
+<def>two</def>
+<form type="simple">iraṇṭu</form>
+<form type="sandhi">iraṇṭ</form>
+<gramGrp>
+  <gram type="role">numeral</gram>
+  <gram type="role">noun</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">um</m></gramGrp>
+</entry>
+<entry>
+<form>mūṉṟ<c type="elided">u</c>-um</form>
+<def>three</def>
+<form type="simple">mūṉṟu</form>
+<form type="sandhi">mūṉṟ</form>
+<gramGrp>
+  <gram type="role">numeral</gram>
+  <gram type="role">noun</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">um</m></gramGrp>
+</entry>
+<entry>
+<form>kaṭi</form>
+<def>censure</def>
+<gramGrp>
+  <gram type="role">noun</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>nilai</form>
+<def>state</def>
+<gramGrp>
+  <gram type="role">noun</gram>
+</gramGrp>
+</entry>
+<entry>
+<form><c type="glide">y</c>ila-<c type="glide">v</c>ē</form>
+<def>not-they</def>
+<form type="simple">ila</form>
+<form type="sandhi"><c type="glide">y</c>ila</form>
+<gramGrp>
+  <gram type="role">plural</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">ē</m></gramGrp>
+</entry>
+<entry>
+<form>poruḷ</form>
+<def>meaning</def>
+<gramGrp>
+  <gram type="role">noun</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>vayiṉ</form>
+<def>in</def>
+<gramGrp>
+  <gram type="role">postposition</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>āṉa</form>
+<def>they become</def>
+<gramGrp>
+  <gram type="role">neuter plural</gram>
+  <gram type="role">third person</gram>
+  <gram type="role">perfective aspect</gram>
+</gramGrp>
+</entry>
+</standOff></TEI>
